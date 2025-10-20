@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AviaThaGreat — Personal Brand</title>
+  <meta name="description" content="AviaThaGreat — Plus Size Model & Fashion Creative" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&family=Yesteryear&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <header class="site-header reveal">
+    <div class="brand"><span class="accent">AviaThaGreat</span></div>
+    <button id="openMenu" class="menu-btn" aria-label="Open menu"><i data-feather="menu"></i><span></span></button>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#brands">Brands</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Packages</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+<div id="mobileNav" class="mobile-nav" aria-hidden="true">
+  <div class="panel">
+    <button id="closeMenu" class="menu-btn" aria-label="Close menu"><i data-feather="x"></i><span>Close</span></button>
+    <nav class="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#brands">Brands</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Packages</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<section id="home" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <h1 class="lux">AviaThaGreat</h1>
+    <h2 class="sub">Empowering women to own their beauty and purpose.</h2>
+    <p class="tag">Plus Size Model & Fashion Creative</p>
+    <a class="btn gold" href="#portfolio">Explore My Work</a>
+  </div>
+
+  <svg class="divider" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path
+      d="M0,60 C240,120 480,0 720,60 C960,120 1200,0 1440,60 L1440,120 L0,120 Z"
+      fill="url(#grad)"
+    ></path>
+    <defs>
+      <linearGradient id="grad" x1="0" x2="1">
+        <stop offset="0%" stop-color="#d4af37" />
+        <stop offset="100%" stop-color="#e8cbb8" />
+      </linearGradient>
+    </defs>
+  </svg>
+</section>
+
+
+  <section id="about" class="about reveal">
+    <div class="about-layout">
+      <div class="gallery" aria-label="About gallery">
+        <span class="ribbon">Empowerment</span>
+        <div class="tile big"><img src="assets/about (1).jpg" alt="Avia editorial portrait 1" /></div>
+        <div class="tile"><img src="assets/about (4).jpg" alt="Avia editorial portrait 2" /></div>
+        <div class="tile"><img src="assets/about (3).jpg" alt="Avia editorial portrait 3" /></div>
+        <div class="tile big"><img src="assets/about (6).jpg" alt="Avia editorial portrait 4" /></div>
+        <div class="tile"><img src="assets/about (5).jpg" alt="Avia editorial portrait 5" /></div>
+        <div class="tile"><img src="assets/about (7).jpg" alt="Avia editorial portrait 6" /></div>
+      </div>
+      <div class="bio">
+        <h3 class="section-title lux">About Me</h3>
+        <p>Hi, I’m Avia Ramsey, also known as AviaThaGreat—born and raised in Kansas City, MO. My passion for fashion and beauty has shaped not only my career but also my mission to inspire and uplift others.</p>
+        <p>I am a licensed cosmetologist, makeup artist, plus-size curve model, actress, community activist, and content creator. Beyond the camera and stage, you can find me hosting and emceeing events, volunteering, and encouraging women of all ages to embrace their confidence and shine.</p>
+        <p>My work in fashion has taken me to runways from New York to London, and I am proudly signed with The Next Paige Agency, where I continue to grow in both acting and modeling. Currently, I’m also furthering my education in marketing and graphic design to expand my creative reach and impact.</p>
+        <p>At the heart of everything I do is a love for self-expression, empowerment, and community.</p>
+        <p class="sig">— Avia Ramsey</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="brands" class="brands reveal">
+    <h3 class="section-title lux">Brands I’ve Collaborated With</h3>
+    <div class="logo-strip" aria-label="Brand logos">
+      <div class="logos" id="logos"></div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio reveal">
+    <h3 class="section-title lux">Featured Work</h3>
+    <div id="portfolioGrid" class="grid"></div>
+    <button id="portfolioToggle" class="btn outline gold">View More</button>
+  </section>
+
+  <section id="services" class="services">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title lux gold-text">Service Packages</h2>
+           
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Amazon Service Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden gold-accent border-2">
+                    <div class="bg-black text-center py-4">
+                        <i data-feather="shopping-bag" class="w-12 h-12 mx-auto text-white"></i>
+                        <h3 class="text-2xl font-bold text-white mt-2">Amazon</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Amazon Photo</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Amazon Video</p>
+                                <p class="text-lg font-bold gold-text">$100</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold">1 Amazon Livestream</p>
+                                <p class="text-lg font-bold gold-text">$150</p>
+                            </li>
+                        </ul>
+                        <button class="mt-6 w-full py-2 bg-black text-white rounded-lg hover:bg-gray-800 transition-colors">Inquire Now</button>
+                    </div>
+                </div>
+               
+                <!-- Instagram Service Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden gold-accent border-2">
+                    <div class="bg-gradient-to-r from-pink-500 to-purple-500 text-center py-4">
+                        <i data-feather="instagram" class="w-12 h-12 mx-auto text-white"></i>
+                        <h3 class="text-2xl font-bold text-white mt-2">Instagram</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Photo Feed Post</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Instagram Story</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold">1 Instagram Reel</p>
+                                <p class="text-lg font-bold gold-text">$100</p>
+                            </li>
+                        </ul>
+                        <button class="mt-6 w-full py-2 bg-gradient-to-r from-pink-500 to-purple-500 text-white rounded-lg hover:opacity-90 transition-opacity">Inquire Now</button>
+                    </div>
+                </div>
+               
+                <!-- Twitter Service Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden gold-accent border-2">
+                    <div class="bg-blue-400 text-center py-4">
+                        <i data-feather="twitter" class="w-12 h-12 mx-auto text-white"></i>
+                        <h3 class="text-2xl font-bold text-white mt-2">Twitter</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Twitter Tweet</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 Twitter Retweet</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold">1 Twitter Thread</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                        </ul>
+                        <button class="mt-6 w-full py-2 bg-blue-400 text-white rounded-lg hover:bg-blue-500 transition-colors">Inquire Now</button>
+                    </div>
+                </div>
+               
+                <!-- UGC Service Card -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden gold-accent border-2">
+                    <div class="bg-green-500 text-center py-4">
+                        <i data-feather="video" class="w-12 h-12 mx-auto text-white"></i>
+                        <h3 class="text-2xl font-bold text-white mt-2">UGC</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 UGC Product Photo</p>
+                                <p class="text-lg font-bold gold-text">$50</p>
+                            </li>
+                            <li class="border-b border-gray-200 pb-3">
+                                <p class="font-semibold">1 UGC Product Video</p>
+                                <p class="text-lg font-bold gold-text">$100</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold">1 UGC Video Ad</p>
+                                <p class="text-lg font-bold gold-text">$150</p>
+                            </li>
+                        </ul>
+                        <button class="mt-6 w-full py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors">Inquire Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section id="reviews" class="reviews reveal">
+    <h3 class="section-title lux">Client Reviews</h3>
+    <div class="slider">
+      <div class="track" id="reviewsTrack"></div>
+      <div class="controls">
+        <button class="arrow prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="arrow next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <h2 class="section-title lux">Contact</h2>
+      <p>Collaboration inquiries welcome. Reach out or connect on socials.</p>
+  
+      <p>
+        <a id="gmailLink" class="btn gold" href="#" rel="noopener">Email Collaboration Inquiry</a>
+      </p>
+  
+      <div class="social">
+        <a href="https://www.instagram.com/aviathagreat/" target="_blank" rel="noopener" aria-label="Instagram">
+          <i data-feather="instagram"></i><span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@aviathagreat?_t=8c3wI6GYvq2&_r=1&fbclid=PAZXh0bgNhZW0CMTEAAafuUjfxdwm8Vp-8D-uXJTnNIm8GJ-hGSUwqKMQwcLNvNJEdsiRvrmb47uVz2A_aem_QnCVP1Pf4Iv_fBH86G1SSw" target="_blank" rel="noopener" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            <span>TikTok</span>
+        </a>
+        <a href="https://www.youtube.com/channel/UC3sF-mnGZJJJhYivtZdkdkA" target="_blank" rel="noopener" aria-label="YouTube">
+          <i data-feather="youtube"></i><span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="brand"><span class="accent">AviaThaGreat</span></div>
+      <div class="email">
+        <a style="color: black;">Plus Size Model & Fashion Creative</a>
+      </div>
+      <div class="quick-links" aria-label="Quick Links">
+        <a id="footerGmailIcon" href="#" rel="noopener" aria-label="Gmail">
+          <i data-feather="mail"></i>
+        </a>
+        <a href="https://www.instagram.com/aviathagreat/" target="_blank" rel="noopener" aria-label="Instagram">
+          <i data-feather="instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@aviathagreat?_t=8c3wI6GYvq2&_r=1&fbclid=PAZXh0bgNhZW0CMTEAAafuUjfxdwm8Vp-8D-uXJTnNIm8GJ-hGSUwqKMQwcLNvNJEdsiRvrmb47uVz2A_aem_QnCVP1Pf4Iv_fBH86G1SSw" target="_blank" rel="noopener" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UC3sF-mnGZJJJhYivtZdkdkA" target="_blank" rel="noopener" aria-label="YouTube">
+          <i data-feather="youtube"></i>
+        </a>
+      </div>
+      <div class="copyright">© 2025 AviaThaGreat</div>
+      <div class="builder">Built by <a href="https://thefreewebsitewizards.com/?fbclid=PAZXh0bgNhZW0CMTEAAad0Jm-GNlXnPPJ1LVG1DBVBoUGdRHC5m3FFwUqGHjUfujAnDPDhsINN8mAv1A_aem_owWh2qpkEErFPYCqV9cPEg" target="_blank" rel="noopener">The Free Website Wizards</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
